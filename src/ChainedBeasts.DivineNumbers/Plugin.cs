@@ -11,8 +11,8 @@ public sealed class Plugin : BasePlugin
 {
     public const string Id = "local.chainedbeasts.divinenumbers";
     public const string Name = "Chained Beasts Divine Numbers";
-    public const string Version = "0.2.6";
-    internal const string GameHash = "ae48a9c3f8018d3f996c4e692a3736f8b5dcb4ead5c8d0e6e40f3e83f0004a6a";
+    public const string Version = "0.2.7";
+    internal const string GameHash = "aaf09f7000da65742bf7f26cccbb64d77dfdfcf829e373ce1f238598d111b1b3";
     private Harmony? _harmony;
     private DetailsController? _controller;
     public override void Load()
@@ -48,7 +48,7 @@ public sealed class Plugin : BasePlugin
             TooltipBindings.Controller = _controller;
             _harmony = new Harmony(Id);
             TooltipBindings.Install(_harmony);
-            Log.LogInfo($"Divine Numbers {Version}: {catalog.Count} audited cards. Hold Ctrl or toggle numbers with {controllerButton}. Controller UI needs manual verification.");
+            Log.LogInfo($"Divine Numbers {Version}: {catalog.Count} curated cards; 1.2.0 compatibility refresh, mechanics audit carried forward. Hold Ctrl or toggle numbers with {controllerButton}. Controller UI needs manual verification.");
         }
         catch (Exception ex)
         {

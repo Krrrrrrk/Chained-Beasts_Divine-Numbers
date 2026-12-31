@@ -1,5 +1,11 @@
 # Expanded effect audit
 
+## Game 1.2.0 compatibility refresh (0.2.7)
+
+Targets Steam build 27542405. The existing 206 cards are carried forward; all seven UI hook signatures, four input hashes, 157 relocated literal values and 35 dump hashes are checked against the current build. Six player settings and 14 vision-effect components are unchanged. A comparison of 235 weapon stat blocks found 33 changed prefabs, including crossbow and throwable-prop changes; none changes the prefab base values currently printed by the curated weapon cards. All 206 description keys still exist; Broken Foot I has a capitalization-only text change. New content is not automatically given cards.
+
+Two literal addresses have multiple equivalent references in a matching named method; the evidence records those alternatives rather than claiming a unique instruction mapping. Source line references and the first-pass files remain historical research anchors. Current hashes and literal checks do not establish every old interpretation on the new gameplay code. A full mechanics audit, live UI checks and multiplayer retesting remain pending; no game was launched.
+
 ## Game 1.0.3 compatibility refresh (0.2.6)
 
 The existing 206-card catalog is carried forward. Game/data fingerprints, generated bindings, native literal addresses and dump hashes now target Steam build 26775394. This update did not launch the game or repeat a full mechanics audit.

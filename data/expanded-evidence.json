@@ -1,798 +1,798 @@
 {
-  "steamBuildId": "26775394",
-  "validation": "Build compatibility refresh; existing card catalog carried forward. Native gameplay mechanics have not been exhaustively re-audited or tested in game.",
+  "steamBuildId": "27542405",
+  "validation": "1.2.0 compatibility refresh. Existing 206-card catalog carried forward with current input hashes, 157 relocated literal checks and serialized-field comparisons. Native gameplay mechanics were not exhaustively re-audited; gameplay and multiplayer testing remain pending.",
   "gameFiles": [
     {
       "path": "GameAssembly.dll",
-      "bytes": 87641088,
-      "sha256": "ae48a9c3f8018d3f996c4e692a3736f8b5dcb4ead5c8d0e6e40f3e83f0004a6a"
+      "bytes": 89215488,
+      "sha256": "aaf09f7000da65742bf7f26cccbb64d77dfdfcf829e373ce1f238598d111b1b3"
     },
     {
       "path": "ChainedBeasts_Data/il2cpp_data/Metadata/global-metadata.dat",
-      "bytes": 20339952,
-      "sha256": "06e3ba76bbf74d9d50e849f019ccbe487be47924b7bd0872395aa12072cc9b35"
+      "bytes": 20647988,
+      "sha256": "2eb1233fc429842679c84c427a8e64a2da27ab8ccd289af41f5ac58c96ff35bf"
     },
     {
       "path": "ChainedBeasts_Data/level1",
-      "bytes": 282592,
-      "sha256": "a43e8de2147fbeb7dd6b06b5ea363dc25701bf3b64e6d337bd63026c432f68d6"
+      "bytes": 299568,
+      "sha256": "86153a805efa0b28007d34a22d9ce2dc2775f2b0358ffdf9b80c67ce1c77d671"
     },
     {
       "path": "ChainedBeasts_Data/sharedassets1.assets",
-      "bytes": 308262648,
-      "sha256": "f2e559eb40e9de2a8874993b9e24aa0d9d4557d7ed02617d47e5d81dafd9a6b3"
+      "bytes": 322717500,
+      "sha256": "ef9cab90d388d44bf80d11c8f493be9878d185b9c98799036c0fa3062c419f4d"
     }
   ],
   "nativeDumps": [
     {
       "file": "Player.txt",
-      "sha256": "4f9cfe93d6d571050c9ff65f290a853793b97546fdb79465c81841b15b333780"
+      "sha256": "f78d728add0f00aa54073d80c328b61b27f168fe994ecc4e965bb92b219b49a4"
     },
     {
       "file": "PlayerData.txt",
-      "sha256": "1f29492e96da271a9d6f42693378282fa806804abd7a0d5ee4237f952805e125"
+      "sha256": "395c7358054e63f6715fc496f31d677b654d7d3198c17d516c4cac983498dab9"
     },
     {
       "file": "PlayerCrowdData.txt",
-      "sha256": "4c77c788fa54e64ebe1820cde80f187d11de5197f8f95ed1a67fb2e4a29a3f12"
+      "sha256": "7b220b10b7c8dfa299d2fe955542063769e5e6b9a39d75babfb41ebcf775b78b"
     },
     {
       "file": "NetworkAgent.txt",
-      "sha256": "0453c4a795c73e1807e5cea8408bcb6cff9711f144c66cba44b10092fa0e7e7f"
+      "sha256": "6ed109c88a5084b499a89890820019bf06919e9dfc2ba200e2c4241a989fd1b2"
     },
     {
       "file": "NetworkHealthObject.txt",
-      "sha256": "0ef72b9f94bdc3cfd06a52b575c64247985879201408855d8cecf680fe59a52d"
+      "sha256": "e8d4ec9ae39560ccd5296653ce912fd913aee2b25ef62ac3b5235e64c15d3fa0"
     },
     {
       "file": "RunDataManager.txt",
-      "sha256": "ae2b1f407709c4b2385f78494bcc69583c050a83c9d09023dd1a7cd2b3de0268"
+      "sha256": "531a93c856ccc75f0992302e95b7e5ec3ac28acf7d3ecb3963a7de37713321f2"
     },
     {
       "file": "GladiatorConsts.txt",
-      "sha256": "8e37890e92252a955371ea1ebf5763ea64024f8dc4f0c4bd10eb22ee9e3a9c05"
+      "sha256": "7cfa9e1de2aa12baa65115ea1fef867346070027556d3e1b99fd657d71f7ebc6"
     },
     {
       "file": "Weapon.txt",
-      "sha256": "2be1da9fdb9fdd40f391daa0970a82f80ebb1af074bed3a9a11437b68a557e0f"
+      "sha256": "012d5566c3ee713cd4abeb70544546dd50b1762bd4e69af35e099735e33def6f"
     },
     {
       "file": "WeaponBow.txt",
-      "sha256": "e96a23647cd953c1bd570916a27e4b0f1e42f29fe60b61d2f2043d5c27c2287e"
+      "sha256": "06b5f0a38a2686d191deef69f8f6cb6aafe377f938111275e672a963ad45d719"
     },
     {
       "file": "WeaponPunch.txt",
-      "sha256": "3b6cab76b0569773c47570de127d43c2bd50b60764c937c7a56799f6486b3b55"
+      "sha256": "93b82cac49cf37a6f8bf84710b824b09d1c0916ffd8e88170df4c265ff09769c"
     },
     {
       "file": "WeaponKnockback.txt",
-      "sha256": "75099058ee772de57678a048b51cb90c5e18c4fa431e25fd6635be9a8223fee2"
+      "sha256": "3ff89f8b1405aabe4cc08ffc963db47206923f25528018ac1d79c71ca82e0ccf"
     },
     {
       "file": "WeaponWirecutters.txt",
-      "sha256": "10361b66cf03b81f7e78a6a1a2801161b1d0703c95abad4b506b7b70b915b6ce"
+      "sha256": "a8d1f08113e0b2abc1d5923308ca0727e49201d835886eb15d81825dbd4698b6"
     },
     {
       "file": "Enemy.txt",
-      "sha256": "d32b18a70a3c5f092ee9fac87a96740233cfc2b46a126f7af0f8e0e801735154"
+      "sha256": "b16cc2d743ed7ce129b5da474f4d5d4cbe3283aaff27c4695dd3681308f9cbd8"
     },
     {
       "file": "EnemyManager.txt",
-      "sha256": "c9255eb6a8c1f0ed418b49f0c24e85e934b84f0831dfb16af9220c83132a021b"
+      "sha256": "3ce86987de54ad30e7f1978fcdaa44993544073875224aa480b03b68779478f9"
     },
     {
       "file": "Chain.txt",
-      "sha256": "c9e07230ddc18d9227eedaf2827fc19e1b111c905dbe547b609f0a66d8df59d5"
+      "sha256": "4457d875a93cb4b0cae5cf435c6be4510f138ddfc510feab40208d4bf9569698"
     },
     {
       "file": "ChainManager.txt",
-      "sha256": "7554b2347104629b4d863d0060539f9aa2fbe47a8edae8e0076f10a1aad711aa"
+      "sha256": "841a1d2a2ae61432e7014b6e5ca340a59a2966cfeef2ed5b6136511d58d85be1"
     },
     {
       "file": "GameLevel.txt",
-      "sha256": "79d22921990cb166f23a223b7b5e1ce4a2d9f46134c82051a58d4b532d991b22"
+      "sha256": "bcd5626b6da496ee90819871fce2e0d9c7d1182dde822dce0da3bb8b003caf75"
     },
     {
       "file": "NetworkPrefabSpawner.txt",
-      "sha256": "243b772f5b7774d55f3e9ec787a8ecbfbc893c9fb59b24c179b91977d06ce1d6"
+      "sha256": "8b64c074d8d10c8c8df49cda82ac2bbc863211f6830cb348c9667bbee36d9750"
     },
     {
       "file": "NetworkPrefabSpawnerList.txt",
-      "sha256": "3771c4b49a1ff857814f7adc8bc0ba1b35ddc8e5453e703c58601b1a19d5eda3"
+      "sha256": "45ee374de406dd85f2254de27ea152eb8c2b9737ceaf341be98cd47fb65ef637"
     },
     {
       "file": "UIGameLobbyTrainerRpc.txt",
-      "sha256": "05661f0f2a38e2980964eb7da8434a391fe416044cb65c4f9a4e41758b51b737"
+      "sha256": "a877715aab89c87f97bd6d2b4e0d19fd4cbb8adae18f37392b56fe89d93f2229"
     },
     {
       "file": "UIGameLobbyDoctorRpc.txt",
-      "sha256": "870553975ad64dd2b4d6c16229288a08eef56e3e047fb79127e7a56e83ad444d"
+      "sha256": "3a450aee950da3ff66af763b3a363f75615a01bc20d6ac6b0d3f4dc67d7b71ff"
     },
     {
       "file": "Pickup.txt",
-      "sha256": "56f003fd4aa20b410e800af12748e933373c4742baff60e97e7e07eb5b9b47ee"
+      "sha256": "b26b118e122fde68e61c13bcd8884b30144fdece2cadcb77456dda916e63f00b"
     },
     {
       "file": "PickupManager.txt",
-      "sha256": "a36a5b36f9bc1e9f9a4e49fa5153df330aaaf2cf03e6f043297700842c7e3a7b"
+      "sha256": "26f230acae9f9bbdfb651bb70baa5815f42f8ea52a6200bea8b78080161f4b32"
     },
     {
       "file": "NearsightedVision.txt",
-      "sha256": "f1e32cfdb33f963a443f469ea338f381d5043a13292649e37ffb154146160db5"
+      "sha256": "ea623fdc71d90362568bc0c9a05f0630b2a8971a90232f8c2e85c7d3eff9c64d"
     },
     {
       "file": "FarsightedVision.txt",
-      "sha256": "cb94841d26dad1616561f569c0a4988cf9d6f08139e99457ec93cca2660e3a6e"
+      "sha256": "291d96c2cd615dbb98f484bc76a65b3260d8842db9959f9cd419057694ca2153"
     },
     {
       "file": "Glare.txt",
-      "sha256": "d77609e3e0316c5efe202b3a700554367976acdd2750c849ffbb6a23e49c4e19"
+      "sha256": "2d684acca8feb24863707e043195fb7abee274e2206570327156bb3a20ab630c"
     },
     {
       "file": "DoubleVision.txt",
-      "sha256": "e18f45abf6ed1834ceaa482fecc2ceb95b58327ab0c19196ae1450b1e230e154"
+      "sha256": "562bf9243a02c8308f4b6d9f0acfd42eec8cbd4d911924115ba0024f5837420d"
     },
     {
       "file": "BlackOutVision.txt",
-      "sha256": "d56d838f754883664fdd72ceac50bc5f45d8d6c6ffa36a34c579d470dfcfc1ab"
+      "sha256": "67eb2429bad18c58692ef473960856985daa67b7d22cc01394960ce067ee4901"
     },
     {
       "file": "CameraZoomedIn.txt",
-      "sha256": "afef670318df4b242f603d1dfdad5597cc517a1c16c9662d4503aa5be208d0c6"
+      "sha256": "d1cf62abc55841a8a1872ba0d7ad21e27307d82d27b19ff69413a44c13ba1a57"
     },
     {
       "file": "ConeOfVision.txt",
-      "sha256": "ab777fcbb3b9e54ad08879240a4352241e606058e2d7a909b1a8875868ee507c"
+      "sha256": "bff3c2f458759b155b2653492f5d27c8aad91efc18e38f2b7d8ce30e67bf4ee5"
     },
     {
       "file": "ConeOfVisionPass.txt",
-      "sha256": "be3c1eea8010f7872d39c4783123a57c2958f5ee69251a013e8ae00b5cd4fcea"
+      "sha256": "da4942b7db06bb2ffef47de8166b84007807b86b3f5cfc54a2c8bff272fac402"
     },
     {
       "file": "ColourBlindness.txt",
-      "sha256": "38aac6450299f142a7bf82bd1b5029096d2a4592e889fdb0c75f77143b7ef4c3"
+      "sha256": "ed6d2654952380b3e1dfbec13c814bc79adc723a044260ef0d96cdd10b85b6a7"
     },
     {
       "file": "RenderEffectManager.txt",
-      "sha256": "9ae92e02ee0d5b3ed9edbbfe0a081fad06897868070f1631aa73e14fd0dc41a9"
+      "sha256": "d376bc7282ea775a529f3410445e25ac5f34c3dd3c4ff3d658c0d3c366d44a1e"
     },
     {
       "file": "UIGameServerLobbyPage.txt",
-      "sha256": "b9c5a4d823cf8447e1b821eb352c244bf5fcd43c69e2b73a30fca13621445227"
+      "sha256": "aec4f5221ca6cf1241e129098356dadcbd4f6f11addd0152fe62027acd1dcdae"
     },
     {
       "file": "UIPlayerInfoTooltip.txt",
-      "sha256": "fc9900c48bad5fd2622633f80ff7f34a0bbb662b70a54ae69c85bac2f35e1e80"
+      "sha256": "a6443169f403f2c8c6c76265a5db2b32a863a4d18b757c2c1bacfad23831f540"
     }
   ],
   "floatConstants": [
     {
-      "address": "0x183bbac10",
+      "address": "0x183cdfc10",
       "expected": 1.0
     },
     {
-      "address": "0x183bbb034",
+      "address": "0x183cdfd00",
       "expected": 6.2831854820251465
     },
     {
-      "address": "0x183bbac0c",
+      "address": "0x183cdfc0c",
       "expected": 0.5
     },
     {
-      "address": "0x183bbada8",
+      "address": "0x183cdfdc0",
       "expected": 0.15000000596046448
     },
     {
-      "address": "0x183bbace4",
+      "address": "0x183cdfcf8",
       "expected": 4.0
     },
     {
-      "address": "0x183bbaca0",
+      "address": "0x183cdfcac",
       "expected": 0.3499999940395355
     },
     {
-      "address": "0x183bbadac",
+      "address": "0x183cdfdc8",
       "expected": 0.4000000059604645
     },
     {
-      "address": "0x183bbac70",
+      "address": "0x183cdfc70",
       "expected": -1.0
     },
     {
-      "address": "0x183bbadd4",
+      "address": "0x183cdfd30",
       "expected": 360.0
     },
     {
-      "address": "0x183bbad0c",
+      "address": "0x183cdfd24",
       "expected": 90.0
     },
     {
-      "address": "0x183bbacb0",
+      "address": "0x183cdfcc0",
       "expected": 0.800000011920929
     },
     {
-      "address": "0x183bbac08",
+      "address": "0x183cdfc08",
       "expected": 0.10000000149011612
     },
     {
-      "address": "0x183bbadb4",
+      "address": "0x183ce0058",
       "expected": 1.5499999523162842
     },
     {
-      "address": "0x183bbadcc",
+      "address": "0x183cdfe3c",
       "expected": 20.0
     },
     {
-      "address": "0x183bbace8",
+      "address": "0x183cdfcfc",
       "expected": 6.0
     },
     {
-      "address": "0x183bbac80",
+      "address": "0x183cdfc84",
       "expected": 0.009999999776482582
     },
     {
-      "address": "0x183bbadc0",
+      "address": "0x183cdff2c",
       "expected": 1.600000023841858
     },
     {
-      "address": "0x183bbacdc",
+      "address": "0x183cdfcec",
       "expected": 2.5
     },
     {
-      "address": "0x183bbade0",
+      "address": "0x183cdfff0",
       "expected": 1.0
     },
     {
-      "address": "0x183bbadf0",
+      "address": "0x183ce0000",
       "expected": 0.0
     },
     {
-      "address": "0x183bbac7c",
+      "address": "0x183cdfc7c",
       "expected": 9.999999747378752e-06
     },
     {
-      "address": "0x183bbac78",
+      "address": "0x183cdfc78",
       "expected": 9.999999439624929e-11
     },
     {
-      "address": "0x183bbac84",
+      "address": "0x183cdfc88",
       "expected": 0.05000000074505806
     },
     {
-      "address": "0x183bbacbc",
+      "address": "0x183cdfccc",
       "expected": 1.2000000476837158
     },
     {
-      "address": "0x183bbadb0",
+      "address": "0x183cdfcd0",
       "expected": 1.25
     },
     {
-      "address": "0x183bbad9c",
+      "address": "0x183ce0050",
       "expected": 1.401298464324817e-45
     },
     {
-      "address": "0x183bbadd8",
+      "address": "0x183ce0060",
       "expected": 500.0
     },
     {
-      "address": "0x183bbae14",
+      "address": "0x183cdfea0",
       "expected": 0.6600000262260437
     },
     {
-      "address": "0x183bbacc4",
+      "address": "0x183cdfcd8",
       "expected": 1.5
     },
     {
-      "address": "0x183bbacf0",
+      "address": "0x183cdfde4",
       "expected": 8.0
     },
     {
-      "address": "0x183bbaeb4",
+      "address": "0x183cdff34",
       "expected": 14.0
     },
     {
-      "address": "0x183bbacf4",
+      "address": "0x183cdfd0c",
       "expected": 10.0
     },
     {
-      "address": "0x183bbace0",
+      "address": "0x183cdfcf4",
       "expected": 3.5
     },
     {
-      "address": "0x183bbac18",
+      "address": "0x183cdfc18",
       "expected": 0.0
     },
     {
-      "address": "0x183bbb618",
+      "address": "0x183ce0854",
       "expected": 64.0
     },
     {
-      "address": "0x183bbacac",
+      "address": "0x183cdfcb8",
       "expected": 0.75
     },
     {
-      "address": "0x183bbad30",
+      "address": "0x183cdfd50",
       "expected": -0.0
     },
     {
-      "address": "0x183bbaf10",
+      "address": "0x183ce003c",
       "expected": 45.0
     },
     {
-      "address": "0x183bbad04",
+      "address": "0x183cdfd1c",
       "expected": 30.0
     },
     {
-      "address": "0x183bbac38",
+      "address": "0x183cdfc38",
       "expected": 15.0
     },
     {
-      "address": "0x183bbb614",
+      "address": "0x183cdfe80",
       "expected": 22.0
     },
     {
-      "address": "0x183bbad10",
+      "address": "0x183cdfd28",
       "expected": 100.0
     },
     {
-      "address": "0x183bbacc0",
+      "address": "0x183cdfcd4",
       "expected": 1.399999976158142
     },
     {
-      "address": "0x183bbacc8",
+      "address": "0x183cdfcdc",
       "expected": 1.7999999523162842
     },
     {
-      "address": "0x183bbb5f0",
+      "address": "0x183cdfe18",
       "expected": 0.666670024394989
     },
     {
-      "address": "0x183bbadc8",
+      "address": "0x183cdfde0",
       "expected": 7.0
     },
     {
-      "address": "0x183bbaca4",
+      "address": "0x183cdfcb0",
       "expected": 0.6000000238418579
     },
     {
-      "address": "0x183bbaee0",
+      "address": "0x183cdfe54",
       "expected": -1.5707963705062866
     },
     {
-      "address": "0x183bbac8c",
+      "address": "0x183cdfc90",
       "expected": 0.20000000298023224
     },
     {
-      "address": "0x183bbae6c",
+      "address": "0x183cdfe50",
       "expected": -0.20000000298023224
     },
     {
-      "address": "0x183bbad28",
+      "address": "0x183cdfd44",
       "expected": -90.0
     },
     {
-      "address": "0x183bbac04",
+      "address": "0x183cdfc04",
       "expected": 0.01745329238474369
     },
     {
-      "address": "0x183bbae5c",
+      "address": "0x183cdfe4c",
       "expected": 50.0
     },
     {
-      "address": "0x183bbaca8",
+      "address": "0x183cdfcb4",
       "expected": 0.699999988079071
     },
     {
-      "address": "0x183bbb0c0",
+      "address": "0x183cdfe20",
       "expected": 0.949999988079071
     },
     {
-      "address": "0x183bbae38",
+      "address": "0x183cdfe1c",
       "expected": 0.8500000238418579
     },
     {
-      "address": "0x183bbafbc",
+      "address": "0x183cdfe38",
       "expected": 13.0
     },
     {
-      "address": "0x183bbaf44",
+      "address": "0x183cdfe14",
       "expected": 0.6499999761581421
     },
     {
-      "address": "0x183bbac24",
+      "address": "0x183cdfc24",
       "expected": 5.0
     },
     {
-      "address": "0x183bbaec0",
+      "address": "0x183cdfe48",
       "expected": 40.0
     },
     {
-      "address": "0x183bbae4c",
+      "address": "0x183cdfe34",
       "expected": 4.5
     },
     {
-      "address": "0x183bbb1f0",
+      "address": "0x183cdfe10",
       "expected": 0.07500000298023224
     },
     {
-      "address": "0x183bbaee8",
+      "address": "0x183cdfe58",
       "expected": -5.0
     },
     {
-      "address": "0x183bbaedc",
+      "address": "0x183cdfd40",
       "expected": -0.5
     },
     {
-      "address": "0x183bbaf4c",
+      "address": "0x183cdfe2c",
       "expected": 1.75
     },
     {
-      "address": "0x183bbb3b0",
+      "address": "0x183ce0608",
       "expected": 999999.0
     },
     {
-      "address": "0x183bbad00",
+      "address": "0x183cdfd18",
       "expected": 16.0
     },
     {
-      "address": "0x183bbacb8",
+      "address": "0x183cdfcc8",
       "expected": 1.100000023841858
     },
     {
-      "address": "0x183bbac20",
+      "address": "0x183cdfc20",
       "expected": 3.0
     },
     {
-      "address": "0x183bbac98",
+      "address": "0x183cdfca0",
       "expected": 0.30000001192092896
     },
     {
-      "address": "0x183bbaf5c",
+      "address": "0x183cdff00",
       "expected": 18.0
     },
     {
-      "address": "0x183bbaf68",
+      "address": "0x183cdfe90",
       "expected": 999.0
     },
     {
-      "address": "0x183bbaebc",
+      "address": "0x183cdfe84",
       "expected": 25.0
     },
     {
-      "address": "0x183bbaf58",
+      "address": "0x183cdfe7c",
       "expected": 12.0
     },
     {
-      "address": "0x183bbb61c",
+      "address": "0x183cdfe98",
       "expected": -2000.0
     },
     {
-      "address": "0x183bbaf34",
+      "address": "0x183cdfc8c",
       "expected": 0.125
     },
     {
-      "address": "0x183bbacb4",
+      "address": "0x183cdfcc4",
       "expected": 0.8999999761581421
     },
     {
-      "address": "0x183bbae10",
+      "address": "0x183cdfe60",
       "expected": 0.33000001311302185
     },
     {
-      "address": "0x183bbb138",
+      "address": "0x183cdfe5c",
       "expected": 0.07999999821186066
     },
     {
-      "address": "0x183bbafac",
+      "address": "0x183ce0098",
       "expected": 2.5999999046325684
     },
     {
-      "address": "0x183bbb390",
+      "address": "0x183ce050c",
       "expected": 2.1500000953674316
     },
     {
-      "address": "0x183bbb37c",
+      "address": "0x183ce04e4",
       "expected": 1.0299999713897705
     },
     {
-      "address": "0x183bbb370",
+      "address": "0x183ce04dc",
       "expected": 0.8399999737739563
     },
     {
-      "address": "0x183bbb0ec",
+      "address": "0x183ce0300",
       "expected": 1.0499999523162842
     },
     {
-      "address": "0x183bbb374",
+      "address": "0x183ce0264",
       "expected": 0.9599999785423279
     },
     {
-      "address": "0x183bbb384",
+      "address": "0x183ce04ec",
       "expected": 1.090000033378601
     },
     {
-      "address": "0x183bbb380",
+      "address": "0x183ce04e8",
       "expected": 1.0399999618530273
     },
     {
-      "address": "0x183bbb378",
+      "address": "0x183ce04e0",
       "expected": 0.9700000286102295
     },
     {
-      "address": "0x183bbb38c",
+      "address": "0x183ce0508",
       "expected": 1.8450000286102295
     },
     {
-      "address": "0x183bbb388",
+      "address": "0x183ce04f0",
       "expected": 1.1299999952316284,
       "priorBuildExpected": 1.1024999618530273
     },
     {
-      "address": "0x183bbb028",
+      "address": "0x183ce04f4",
       "expected": 1.3200000524520874
     },
     {
-      "address": "0x183bbaea4",
+      "address": "0x183cdff20",
       "expected": 1.0666600465774536
     },
     {
-      "address": "0x183bbada4",
+      "address": "0x183cdfdbc",
       "expected": 0.019999999552965164
     },
     {
-      "address": "0x183bbad14",
+      "address": "0x183cdfd2c",
       "expected": 180.0
     },
     {
-      "address": "0x183bbae90",
+      "address": "0x183cdff04",
       "expected": 1.0000000031710769e-30
     },
     {
-      "address": "0x183bbac3c",
+      "address": "0x183cdfc3c",
       "expected": 57.295780181884766
     },
     {
-      "address": "0x183bbaecc",
+      "address": "0x183cdff44",
       "expected": 1500.0
     },
     {
-      "address": "0x183bbae98",
+      "address": "0x183cdff10",
       "expected": 0.4620000123977661
     },
     {
-      "address": "0x183bbaec4",
+      "address": "0x183cdff3c",
       "expected": 69.0
     },
     {
-      "address": "0x183bbae9c",
+      "address": "0x183cdff14",
       "expected": 0.6060000061988831
     },
     {
-      "address": "0x183bbaec8",
+      "address": "0x183cdff40",
       "expected": 480.0
     },
     {
-      "address": "0x183bbae94",
+      "address": "0x183cdff08",
       "expected": 0.05999999865889549
     },
     {
-      "address": "0x183bbac94",
+      "address": "0x183cdfc9c",
       "expected": 0.25
     },
     {
-      "address": "0x183bbaea0",
+      "address": "0x183cdff1c",
       "expected": 0.9999989867210388
     },
     {
-      "address": "0x183bbaeb8",
+      "address": "0x183cdff38",
       "expected": 17.5
     },
     {
-      "address": "0x183bbaee4",
+      "address": "0x183cdff54",
       "expected": -3.0
     },
     {
-      "address": "0x183bbaed4",
+      "address": "0x183cdff4c",
       "expected": -0.10000000149011612
     },
     {
-      "address": "0x183bbaed8",
+      "address": "0x183cdff50",
       "expected": -0.13962633907794952
     },
     {
-      "address": "0x183bbaeac",
+      "address": "0x183cdfcf0",
       "expected": 3.1415927410125732
     },
     {
-      "address": "0x183bbaea8",
+      "address": "0x183cdff28",
       "expected": 1.5707963705062866
     },
     {
-      "address": "0x183bbaef0",
+      "address": "0x183cdff60",
       "expected": 1.5
     },
     {
-      "address": "0x183bbaf00",
+      "address": "0x183cdff0c",
       "expected": 0.18000000715255737
     },
     {
-      "address": "0x183bbaf14",
+      "address": "0x183ce0044",
       "expected": 135.0
     },
     {
-      "address": "0x183bbaf18",
+      "address": "0x183ce004c",
       "expected": -25.0
     },
     {
-      "address": "0x183bbaf08",
+      "address": "0x183ce0030",
       "expected": 0.014999999664723873
     },
     {
-      "address": "0x183bbaf0c",
+      "address": "0x183ce0034",
       "expected": 0.029999999329447746
     },
     {
-      "address": "0x183bbafa0",
+      "address": "0x183ce0048",
       "expected": -12.0
     },
     {
-      "address": "0x183bbaf04",
+      "address": "0x183cdff24",
       "expected": 1.2999999523162842
     },
     {
-      "address": "0x183bbaf64",
+      "address": "0x183cdffdc",
       "expected": 600.0
     },
     {
-      "address": "0x183bbabfc",
+      "address": "0x183cdfbfc",
       "expected": 9.999999747378752e-05
     },
     {
-      "address": "0x183bbaf2c",
+      "address": "0x183cdffc0",
       "expected": 0.032999999821186066
     },
     {
-      "address": "0x183bbaf60",
+      "address": "0x183cdfe40",
       "expected": 24.0
     },
     {
-      "address": "0x183bbaf38",
+      "address": "0x183cdfe64",
       "expected": 0.3330000042915344
     },
     {
-      "address": "0x183bbaf3c",
+      "address": "0x183cdffc8",
       "expected": 0.33329999446868896
     },
     {
-      "address": "0x183bbaf54",
+      "address": "0x183cdfd08",
       "expected": 9.5
     },
     {
-      "address": "0x183bbaf30",
+      "address": "0x183cdfe9c",
       "expected": 0.0625
     },
     {
-      "address": "0x183bbaf6c",
+      "address": "0x183cdffe4",
       "expected": -0.07843136787414551
     },
     {
-      "address": "0x183bbaf24",
+      "address": "0x183cdffb8",
       "expected": 0.01568627543747425
     },
     {
-      "address": "0x183bbaf80",
+      "address": "0x183ce0020",
       "expected": 0.0
     },
     {
-      "address": "0x183bbae00",
+      "address": "0x183cdfc10",
       "expected": 1.0
     },
     {
-      "address": "0x183bbaf40",
+      "address": "0x183cdff74",
       "expected": 0.44999998807907104
     },
     {
-      "address": "0x183bbacd8",
+      "address": "0x183cdfce8",
       "expected": 2.0
     },
     {
-      "address": "0x183bbaf50",
+      "address": "0x183cdffd4",
       "expected": 1.899999976158142
     },
     {
-      "address": "0x183bbaf28",
+      "address": "0x183cdffbc",
       "expected": 0.02666660025715828
     },
     {
-      "address": "0x183bbaf20",
+      "address": "0x183cdffb4",
       "expected": 0.01333330012857914
     },
     {
-      "address": "0x183bbaf48",
+      "address": "0x183cdffd0",
       "expected": 1.149999976158142
     },
     {
-      "address": "0x183bbaf1c",
+      "address": "0x183cdffb0",
       "expected": 9.999999974752427e-07
     },
     {
-      "address": "0x183bbaf70",
+      "address": "0x183cdfc10",
       "expected": 1.0
     },
     {
-      "address": "0x183bbb598",
+      "address": "0x183cdfe8c",
       "expected": 35.0
     },
     {
-      "address": "0x183bbadd0",
+      "address": "0x183cdfde8",
       "expected": 70.0
     },
     {
-      "address": "0x183bbb604",
+      "address": "0x183ce0840",
       "expected": 1.4500000476837158
     },
     {
-      "address": "0x183bbb610",
+      "address": "0x183ce0844",
       "expected": 1.9500000476837158
     },
     {
-      "address": "0x183bbaf94",
+      "address": "0x183ce0068",
       "expected": 0.4440000057220459
     },
     {
-      "address": "0x183bbaf98",
+      "address": "0x183ce006c",
       "expected": 0.6660000085830688
     },
     {
-      "address": "0x183bbaf9c",
+      "address": "0x183ce0070",
       "expected": 18.84955596923828
     },
     {
-      "address": "0x183bbb0a8",
+      "address": "0x183ce01fc",
       "expected": -80.0
     },
     {
-      "address": "0x183bbb09c",
+      "address": "0x183ce01f0",
       "expected": 1.590000033378601
     },
     {
-      "address": "0x183bbb0b8",
+      "address": "0x183ce01f8",
       "expected": -2.299999952316284
     },
     {
-      "address": "0x183bbae70",
+      "address": "0x183cdfee8",
       "expected": -3.5
     },
     {
-      "address": "0x183bbb0bc",
+      "address": "0x183ce0200",
       "expected": -180.0
     },
     {
-      "address": "0x183bbb27c",
+      "address": "0x183ce04a8",
       "expected": 0.6666666865348816
     },
     {
-      "address": "0x183bbaf90",
+      "address": "0x183cdffc4",
       "expected": 0.03999999910593033
     },
     {
-      "address": "0x183bbb04c",
+      "address": "0x183cdfd04",
       "expected": 9.0
     },
     {
-      "address": "0x183bbb050",
+      "address": "0x183ce0120",
       "expected": 11.0
     },
     {
-      "address": "0x183bbb048",
+      "address": "0x183ce011c",
       "expected": 3.299999952316284
     },
     {
-      "address": "0x183bbb058",
+      "address": "0x183cdff8c",
       "expected": -10.0
     },
     {
-      "address": "0x183bbb044",
+      "address": "0x183ce0114",
       "expected": 0.1899999976158142
     }
   ],
@@ -865,15 +865,6 @@
     "weaponSource": "Curated base values in cards come from analysis/weapon-damage/weapon-prefabs.json; fired arrows use arrowPrefab, not the throwable bow projectile."
   },
   "previousBuildAudit": {
-    "steamBuildId": "26369255",
-    "numericConstantsUnchanged": 157,
-    "playerFieldsUnchanged": 6,
-    "renderEffectComponentsUnchanged": 14,
-    "weaponStatBlocksUnchanged": 235,
-    "descriptionsUnchanged": 206,
-    "nativeReview": "Numeric source methods retain their mechanics. GameLevel.OnAllPlayersSpawned now checks an empty ally list before selecting the Infatuated camera target. Enemy.OnCollisionStay has a recovered tail, outside the card formulas. Address-normalized ISIL comparison is bounded static evidence, not a gameplay test."
-  },
-  "hotfixAudit": {
     "gameVersion": "1.0.3",
     "steamBuildId": "26775394",
     "generatedBindingsRefreshed": true,
@@ -887,6 +878,54 @@
       }
     ],
     "catalogCarriedForward": true,
+    "gameLaunched": false,
+    "gameplayTested": false
+  },
+  "hotfixAudit": {
+    "gameVersion": "1.2.0",
+    "steamBuildId": "27542405",
+    "generatedBindingsRefreshed": true,
+    "nativeLiteralAddressesRefreshed": 157,
+    "changedNativeLiterals": [],
+    "equivalentLiteralReferences": [
+      {
+        "old": "0x183bbae00",
+        "candidates": [
+          "0x183cdfc10",
+          "0x183cdfe00",
+          "0x183cdfff0",
+          "0x183ce0010"
+        ],
+        "note": "Equivalent literal references in the matching named method; no unique instruction mapping asserted."
+      },
+      {
+        "old": "0x183bbaf70",
+        "candidates": [
+          "0x183cdfc10",
+          "0x183cdfe00",
+          "0x183cdfff0",
+          "0x183ce0010"
+        ],
+        "note": "Equivalent literal references in the matching named method; no unique instruction mapping asserted."
+      }
+    ],
+    "catalogCarriedForward": true,
+    "assetComparison": {
+      "playerFields": 6,
+      "renderEffects": 14,
+      "weaponPrefabs": 235,
+      "cardDescriptions": 206,
+      "changedWeaponPrefabs": 33,
+      "descriptionChanges": [
+        {
+          "kind": "description",
+          "name": "Broken Foot{[lvl]} (1 skull)",
+          "term": "Injuries/WalkWithALimp_Desc_1",
+          "old": "Walk with a limp",
+          "new": "Walk With a Limp"
+        }
+      ]
+    },
     "gameLaunched": false,
     "gameplayTested": false
   }

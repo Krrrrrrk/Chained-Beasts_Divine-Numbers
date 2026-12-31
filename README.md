@@ -1,6 +1,6 @@
 # Chained Beasts: Divine Numbers
 
-I've given this a surface-level test on **Chained Beasts 1.0.3 (Steam build 26775394)**, and the basic features appear to be working. I haven't checked every mechanic or edge case.
+Updated for **Chained Beasts 1.2.0 (Steam build 27542405)**. Builds and offline checks pass; this update has not been tested in game. The previous surface-level test was on 1.0.3.
 
 Ever wish the game would just tell you what a skill *actually* does?
 
@@ -8,13 +8,13 @@ Divine Numbers adds a small info panel with the numbers behind skills, afflictio
 
 It doesn't replace the game's descriptions or change how anything works. It's just extra information when you want it. **Shift still works normally** for the game's built-in status explanations.
 
-**Current version:** 0.2.6 · **Supported Steam build:** 26775394
+**Current version:** 0.2.7 · **Supported Steam build:** 27542405
 
-**[Download Divine Numbers v0.2.6](https://github.com/Krrrrrrk/Chained-Beasts_Divine-Numbers/releases/tag/v0.2.6)**
+**[Download Divine Numbers v0.2.7](https://github.com/Krrrrrrk/Chained-Beasts_Divine-Numbers/releases/tag/v0.2.7)**
 
 ## What does it show?
 
-There are currently **206 entries** covering:
+The existing **206 entries** are carried forward for this compatibility update. Literal and asset checks pass, but the full mechanics audit has not been repeated for 1.2.0. They cover:
 
 - 50 skills and beast variants
 - 134 affliction entries (including different severity levels)

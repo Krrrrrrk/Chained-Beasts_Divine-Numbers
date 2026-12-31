@@ -1,6 +1,6 @@
-Divine Numbers 0.2.6
+Divine Numbers 0.2.7
 
-Requires Steam build 26775394 and an existing BepInEx IL2CPP installation.
+Requires Chained Beasts 1.2.0 / Steam build 27542405 and an existing BepInEx IL2CPP installation.
 No Foundation dependency.
 
 Close the game. Copy the included BepInEx folder into the Chained Beasts folder.
@@ -36,7 +36,9 @@ an audited card show no extra box rather than unrelated beast numbers.
 Check BepInEx/LogOutput.log if R3 does nothing: startup lists connected gamepads,
 and presses log the device, resolved player, application focus and toggle state.
 
-Includes 206 cards: 50 skills/variants, 134 affliction severity entries,
+This compatibility update carries forward the existing mechanics audit;
+gameplay and UI retesting on 1.2.0 are pending. This compatibility update carries forward the existing mechanics audit;
+gameplay and UI retesting on 1.2.0 are pending. Includes 206 cards: 50 skills/variants, 134 affliction severity entries,
 18 purchases and four shared statuses. See AUDIT.md for findings and limits.
 Unknown/locked descriptions have no guessed card. Numbers are usually base
 values; final results depend on modifiers. One training-only entry is unresolved.
