@@ -1,6 +1,6 @@
 # Chained Beasts: Divine Numbers
 
-Updated for **Chained Beasts 1.2.0 (Steam build 27542405)**. Builds and offline checks pass; this update has not been tested in game. The previous surface-level test was on 1.0.3.
+The current setup has passed a surface-level retest on **Chained Beasts 1.2.0 (Steam build 27542405)** after the Foundation/TC **1.1.6** checkpoint fix. Basic play is working again, including the reported movement issue. This does not establish every mechanic, save/resume case or multiplayer interaction.
 
 Ever wish the game would just tell you what a skill *actually* does?
 
